@@ -84,7 +84,7 @@ const I18N = {
     "form.email": "回覆信箱 *",
     "form.type": "需求型號 *",
     "form.msg": "數量、部署需求與預計時程 *",
-    "form.submit": "開啟郵件送出詢價",
+    "form.submit": "送出專案詢問",
     "form.copy": "複製需求摘要",
     "footer.note": "所有專案均遵循適用之代理經銷與出口合規規範。"
   },
@@ -173,7 +173,7 @@ const I18N = {
     "form.email": "回复邮箱 *",
     "form.type": "需求型号 *",
     "form.msg": "数量、部署需求与预计排期 *",
-    "form.submit": "打开邮件发送询价",
+    "form.submit": "提交项目询价",
     "form.copy": "复制需求摘要",
     "footer.note": "所有项目均遵循适用之代理经销与出口合规规范。"
   },
@@ -262,7 +262,7 @@ const I18N = {
     "form.email": "Reply Email *",
     "form.type": "Target Model *",
     "form.msg": "Quantity, Needs & Timeline *",
-    "form.submit": "Open Email Draft",
+    "form.submit": "Send Inquiry",
     "form.copy": "Copy Inquiry Brief",
     "footer.note": "All projects follow applicable distribution and export compliance rules."
   },
@@ -351,7 +351,7 @@ const I18N = {
     "form.email": "返信先メール *",
     "form.type": "対象モデル *",
     "form.msg": "数量・ご要望・導入時期 *",
-    "form.submit": "メールアプリを開く",
+    "form.submit": "お問い合わせを送信",
     "form.copy": "依頼内容をコピー",
     "footer.note": "すべての案件は適用される販売および輸出管理規則に準拠します。"
   },
@@ -440,7 +440,7 @@ const I18N = {
     "form.email": "회신 이메일 *",
     "form.type": "대상 모델 *",
     "form.msg": "수량, 요구사항 및 일정 *",
-    "form.submit": "이메일 초안 열기",
+    "form.submit": "문의 보내기",
     "form.copy": "문의 내용 복사",
     "footer.note": "모든 프로젝트는 관련 유통 및 수출 통제 규정을 준수합니다."
   }
