@@ -94,15 +94,83 @@ function buildInquirySummary() {
 }
 
 if (inquiryForm) {
-  inquiryForm.addEventListener("submit", (e) => {
+  inquiryForm.addEventListener("submit", async (e) => {
     e.preventDefault();
+    const submitBtn = inquiryForm.querySelector('button[type="submit"]');
     const orgName = document.getElementById("orgName").value.trim();
+    const contactName = document.getElementById("contactName").value.trim();
+    const email = document.getElementById("email").value.trim();
     const serviceType = document.getElementById("serviceType").value;
-    const summary = buildInquirySummary();
-    const subject = encodeURIComponent(`[AIPro 詢價] ${orgName} - ${serviceType}`);
-    const body = encodeURIComponent(summary);
-    window.location.href = `mailto:a2656598@me.com?subject=${subject}&body=${body}`;
-    formFeedback.textContent = "已為你開啟預設郵件程式，若未自動跳轉也可改點上方「複製需求摘要」直接寄送至 a2656598@me.com。";
+    const message = document.getElementById("message").value.trim();
+    const lang = document.documentElement.lang || "zh-Hant";
+
+    const sendingText = {
+      "zh-Hant": "傳送中...",
+      "zh-Hans": "发送中...",
+      en: "Sending...",
+      ja: "送信中...",
+      ko: "전송 중...",
+    }[lang] || "傳送中...";
+
+    const successText = {
+      "zh-Hant": "✓ 已成功送出詢問！我們將盡快回覆至你的信箱。",
+      "zh-Hans": "✓ 已成功发送询价！我们将尽快回复至你的邮箱。",
+      en: "✓ Inquiry sent! We will reply to your email shortly.",
+      ja: "✓ お問い合わせを送信しました。折り返しご連絡いたします。",
+      ko: "✓ 문의가 성공적으로 전송되었습니다. 곧 회신드리겠습니다.",
+    }[lang] || "✓ 已成功送出詢問！我們將盡快回覆至你的信箱。";
+
+    const fallbackText = {
+      "zh-Hant": "自動寄信服務暫時無法連線，已改為開啟郵件草稿；或請點「複製需求摘要」直接寄至 a2656598@me.com。",
+      "zh-Hans": "自动发送服务暂时无法连接，已改为打开邮件草稿；或请点击「复制需求摘要」寄至 a2656598@me.com。",
+      en: "Automatic delivery is temporarily unavailable. Opening your email draft instead (or copy the brief and send to a2656598@me.com).",
+      ja: "自動送信に接続できないためメールアプリを開きます（または内容をコピーして a2656598@me.com へお送りください）。",
+      ko: "자동 전송에 연결할 수 없어 메일 초안을 엽니다(또는 내용을 복사해 a2656598@me.com 으로 보내주세요).",
+    }[lang] || "自動寄信服務暫時無法連線，已改為開啟郵件草稿。";
+
+    const originalLabel = submitBtn ? submitBtn.textContent : "";
+    if (submitBtn) {
+      submitBtn.disabled = true;
+      submitBtn.textContent = sendingText;
+    }
+    formFeedback.textContent = "";
+
+    try {
+      const response = await fetch("https://formsubmit.co/ajax/a2656598@me.com", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify({
+          _subject: `[AIPro 官網詢價] ${orgName} - ${serviceType}`,
+          _template: "table",
+          _captcha: "false",
+          _replyto: email,
+          單位與公司: orgName,
+          聯絡人: contactName,
+          回覆信箱: email,
+          需求型號: serviceType,
+          專案說明: message,
+          來源語系: lang,
+        }),
+      });
+
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      formFeedback.textContent = successText;
+      inquiryForm.reset();
+    } catch {
+      const summary = buildInquirySummary();
+      const subject = encodeURIComponent(`[AIPro 詢價] ${orgName} - ${serviceType}`);
+      const body = encodeURIComponent(summary);
+      window.location.href = `mailto:a2656598@me.com?subject=${subject}&body=${body}`;
+      formFeedback.textContent = fallbackText;
+    } finally {
+      if (submitBtn) {
+        submitBtn.disabled = false;
+        submitBtn.textContent = originalLabel;
+      }
+    }
   });
 }
 
