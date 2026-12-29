@@ -70,8 +70,8 @@ const I18N = {
     "about.1.d": "所有專案均依正規代理與最終用戶審查規範辦理，開立正式三聯發票。",
     "about.2.t": "工程師視角",
     "about.2.d": "具備大型廠區駐點經驗，不只供應硬體，更重視長期穩定度。",
-    "about.3.t": "開放國際洽詢",
-    "about.3.d": "目前基地位於台灣，網站提供多語系資訊方便海外單位初步聯繫。",
+    "about.3.t": "台灣境內專責服務",
+    "about.3.d": "專注台灣境內學研單位與企業之合規專案交付、規格評估與技術支援。",
     "contact.kicker": "CONTACT",
     "contact.title": "啟動你的算力專案",
     "contact.desc": "歡迎留下預計型號、數量與部署地區，我們將盡快與你聯繫。",
@@ -86,7 +86,7 @@ const I18N = {
     "form.msg": "數量、部署需求與預計時程 *",
     "form.submit": "送出專案詢問",
     "form.copy": "複製需求摘要",
-    "footer.note": "所有專案均遵循適用之代理經銷與出口合規規範。"
+    "footer.note": "專注台灣境內學研單位與企業之合規專案交付，開立正規三聯式統一發票。"
   },
   "zh-Hans": {
     "nav.hardware": "RTX PRO 全系列",
@@ -159,8 +159,8 @@ const I18N = {
     "about.1.d": "所有项目均依正规代理与最终用户审查规范办理，开立正式发票。",
     "about.2.t": "工程师视角",
     "about.2.d": "具备大型厂区驻点经验，不只供应硬件，更重视长期稳定度。",
-    "about.3.t": "开放国际洽询",
-    "about.3.d": "目前基地位于台湾，网站提供多语系信息方便海外单位初步联系。",
+    "about.3.t": "台湾境内专责服务",
+    "about.3.d": "专注台湾境内科研单位与企业之合规项目交付、规格评估与技术支持。",
     "contact.kicker": "CONTACT",
     "contact.title": "启动你的算力项目",
     "contact.desc": "欢迎留下预计型号、数量与部署地区，我们将尽快与你联系。",
@@ -175,7 +175,7 @@ const I18N = {
     "form.msg": "数量、部署需求与预计排期 *",
     "form.submit": "提交项目询价",
     "form.copy": "复制需求摘要",
-    "footer.note": "所有项目均遵循适用之代理经销与出口合规规范。"
+    "footer.note": "专注台湾境内科研单位与企业之合规项目交付，开立正式统一发票。"
   },
   "en": {
     "nav.hardware": "RTX PRO Lineup",
@@ -248,8 +248,8 @@ const I18N = {
     "about.1.d": "Authorized distribution sourcing, end-user checks, and formal invoicing.",
     "about.2.t": "Engineer-Led",
     "about.2.d": "Backed by large-facility field engineering experience—built for stability.",
-    "about.3.t": "Open to Inquiries",
-    "about.3.d": "Headquartered in Taiwan; multilingual pages support initial international outreach.",
+    "about.3.t": "Taiwan Domestic Focus",
+    "about.3.d": "Dedicated to compliant project delivery, sizing, and support for academic and enterprise clients in Taiwan.",
     "contact.kicker": "CONTACT",
     "contact.title": "Start Your Project",
     "contact.desc": "Share your target model, quantity, and timeline to begin.",
@@ -264,7 +264,7 @@ const I18N = {
     "form.msg": "Quantity, Needs & Timeline *",
     "form.submit": "Send Inquiry",
     "form.copy": "Copy Inquiry Brief",
-    "footer.note": "All projects follow applicable distribution and export compliance rules."
+    "footer.note": "Dedicated to compliant project delivery for academic institutions and enterprises in Taiwan."
   },
   "ja": {
     "nav.hardware": "RTX PRO 全製品",
@@ -337,8 +337,8 @@ const I18N = {
     "about.1.d": "正規ルート調達とエンドユーザー審査を厳格に遵守。",
     "about.2.t": "エンジニア主導",
     "about.2.d": "大規模施設の現場経験に基づき、長期安定運用を前提に設計。",
-    "about.3.t": "多言語で相談可能",
-    "about.3.d": "拠点は台湾ですが、海外からのお問い合わせにも対応します。",
+    "about.3.t": "台湾国内向け専任対応",
+    "about.3.d": "台湾国内の学術機関・企業に対する法令遵守の正規納入と技術支援に特化しています。",
     "contact.kicker": "CONTACT",
     "contact.title": "プロジェクトを始める",
     "contact.desc": "ご希望のモデル・数量・導入時期をお知らせください。",
@@ -353,7 +353,7 @@ const I18N = {
     "form.msg": "数量・ご要望・導入時期 *",
     "form.submit": "お問い合わせを送信",
     "form.copy": "依頼内容をコピー",
-    "footer.note": "すべての案件は適用される販売および輸出管理規則に準拠します。"
+    "footer.note": "台湾国内の学術機関および企業向けの法令遵守プロジェクト納入に特化しています。"
   },
   "ko": {
     "nav.hardware": "RTX PRO 전체",
@@ -426,8 +426,8 @@ const I18N = {
     "about.1.d": "정식 유통 경로 및 최종 사용자 검증 절차를 철저히 준수.",
     "about.2.t": "엔지니어 주도",
     "about.2.d": "대형 시설 현장 경험을 바탕으로 장기 안정성을 설계.",
-    "about.3.t": "다국어 문의 가능",
-    "about.3.d": "거점은 대만이며 해외 기관의 초기 문의를 다국어로 지원합니다.",
+    "about.3.t": "대만 내 전담 지원",
+    "about.3.d": "대만 내 학술기관 및 기업을 대상으로 규정을 준수한 납품과 기술 지원에 집중합니다.",
     "contact.kicker": "CONTACT",
     "contact.title": "프로젝트 시작하기",
     "contact.desc": "희망 모델, 수량, 도입 일정을 남겨주세요.",
@@ -442,7 +442,7 @@ const I18N = {
     "form.msg": "수량, 요구사항 및 일정 *",
     "form.submit": "문의 보내기",
     "form.copy": "문의 내용 복사",
-    "footer.note": "모든 프로젝트는 관련 유통 및 수출 통제 규정을 준수합니다."
+    "footer.note": "대만 내 학술기관 및 기업을 위한 컴플라이언스 준수 프로젝트 납품에 집중합니다."
   }
 };
 
